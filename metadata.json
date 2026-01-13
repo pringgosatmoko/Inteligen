@@ -1,0 +1,9 @@
+{
+  "name": "OmniBridge Intelligence Suite",
+  "description": "Advanced AI interface with integrated surveillance and multi-model processing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
